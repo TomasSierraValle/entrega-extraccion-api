@@ -1,0 +1,16 @@
+GOOGLE COLAB
+1. Abrir https://colab.research.google.com/ y crear un cuaderno.
+2. Ejecutar: !pip install requests python-dotenv
+3. Subir main.py al panel Archivos de Colab.
+4. Crear .env con:
+   API_URL=https://jsonplaceholder.typicode.com/posts
+   API_LIMIT=10
+5. Ejecutar: !python main.py
+6. Leer resultado:
+   import json
+   with open("data/data_extracted.json", encoding="utf-8") as f:
+       datos = json.load(f)
+   datos[:3]
+7. Descargar:
+   from google.colab import files
+   files.download("data/data_extracted.json")
