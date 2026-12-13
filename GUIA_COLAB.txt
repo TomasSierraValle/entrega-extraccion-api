@@ -1,0 +1,20 @@
+EJECUTAR EN GOOGLE COLAB
+
+1. Crear un cuaderno en https://colab.research.google.com/
+2. Subir main.py al panel Archivos.
+3. Instalar dependencias:
+   !pip install requests python-dotenv
+4. Crear .env en una celda:
+   %%writefile .env
+   API_URL=https://jsonplaceholder.typicode.com/posts
+   API_LIMIT=10
+5. Ejecutar:
+   !python main.py
+6. Visualizar:
+   import json
+   with open("data/data_extracted.json", encoding="utf-8") as f:
+       records = json.load(f)
+   display(records[:5])
+7. Descargar:
+   from google.colab import files
+   files.download("data/data_extracted.json")
